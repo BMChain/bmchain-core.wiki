@@ -1,6 +1,11 @@
 # Operations
 
-* create_custom_token
-* transfer_custom_token
-* setup_emissions
-* get_custom_tokens
+## cli_wallet api
+
+* create_custom_token( control_account, init_supply, broadcast );
+
+* transfer_custom_token( from, to, amount, broadcast );
+
+* setup_emissions( control_account, symbol, schedule_time, inflation_rate, interval_seconds, interval_count, emissions_unit, broadcast );
+
+* get_custom_tokens( limit ) const;
