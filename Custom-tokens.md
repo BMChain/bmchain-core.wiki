@@ -11,7 +11,7 @@
 * get_custom_tokens( limit )
 
 ## create_custom_token
-* control_account - account which controle new token
+* control_account - account which control new token
 * init_supply - string look like "1000.000 TOKEN", where TOKEN is ticker of new custom token, 1000.000 is initial supply of created token.
 
 ## transfer_custom_token
