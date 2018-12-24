@@ -24,7 +24,7 @@ Allows to get list of custom tokens with their properties
 
 ## setup_emissions
 Allows to setup emission parameters for new token
-* schedule_time - start time for emission new tokens
+* schedule_time - start time for emission new tokens, string like "2018-12-30T23:59:59"
 * inflation_rate - inflation rate, defines how many new tokens will be produce each emission interval
 * interval_seconds
 * interval_count - this parameter and interval_seconds are used for calculate new emission time by using formula new_schedule_time = schedule_time + (interval_seconds * interval_count)
